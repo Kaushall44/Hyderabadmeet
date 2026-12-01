@@ -31,7 +31,7 @@ export const featuredProfiles = profiles.slice(0,6);
 export const homeProfiles = ['riya-kapoor','sana-mirza','ishika-reddy','naina-verma','aaliya-khan','kashvi-rao'].map(slug => profiles.find(p=>p.slug===slug)!);
 
 export type Location = { name:string; slug:string; descriptor:string; description:string; overview:string; related:string[] };
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '') || 'https://www.aarohiverma.in';
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '') || 'https://hyderabadmeet.vercel.app';
 export const locations: Location[] = [
   {name:'Banjara Hills',slug:'banjara-hills',descriptor:'Arts, dining, and central-west Hyderabad',description:'Explore Hyderabad profile information and local guides for Banjara Hills, a central-west neighborhood known for its dining, retail, and residential streets.',overview:'Use this guide to browse profiles associated with Banjara Hills and plan around the city’s established central-west districts. Review each profile individually, then confirm the meeting area and schedule directly.',related:['jubilee-hills','somajiguda','begumpet']},
   {name:'Jubilee Hills',slug:'jubilee-hills',descriptor:'A leafy west Hyderabad neighborhood',description:'Browse profile introductions and local information for Jubilee Hills, a west Hyderabad area with residential streets, restaurants, and entertainment venues.',overview:'Jubilee Hills sits alongside several popular west-side neighborhoods. This page groups the profile listings associated with the area and links to nearby guides, so you can compare local context before making an enquiry.',related:['banjara-hills','madhapur','hitech-city']},

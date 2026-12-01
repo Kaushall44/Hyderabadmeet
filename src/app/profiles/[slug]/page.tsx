@@ -34,7 +34,7 @@ export default async function ProfilePage({params}:Props){
       <div className="detail-portrait"><Image src={profile.image} alt="Editorial portrait photograph" fill sizes="(max-width: 640px) 100vw, 45vw" preload/></div>
       <div className="detail-copy"><Breadcrumbs items={crumbs}/><span className="eyebrow">{profile.label.toUpperCase()} / HYDERABAD</span><h1>{profile.name}<em>, {profile.age}</em></h1><p>{profile.description}</p>
         <div className="detail-tags"><span>{profile.areas[0]}</span><span>Hyderabad</span><span>Adults 18+</span></div>
-        <a className="button button-gold" href="https://wa.me/918595767689?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20a%20profile%20on%20Hyderabad%20Meet." target="_blank" rel="noopener noreferrer">Enquire about this profile <span>&#8599;</span></a>
+        <a className="button button-gold" href="https://wa.me/916969696969?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20a%20profile%20on%20Hyderabad%20Meet." target="_blank" rel="noopener noreferrer">Enquire about this profile <span>&#8599;</span></a>
         <small>Confirm availability and arrangements directly before making plans.</small>
       </div>
     </section>

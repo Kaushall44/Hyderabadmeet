@@ -9,7 +9,7 @@
 - Open Graph and Twitter metadata plus generated share-card images, a custom SVG favicon, and a web manifest.
 - Responsive Next.js image delivery for Unsplash images with alt text, lazy loading below the fold, hero/detail image preloading, AVIF/WebP output, stable image containers, and an optimizer cache TTL. The original site image files were not available locally; portrait sources remain external Unsplash assets.
 - No externally loaded fonts; the design uses local system font stacks. Core page content and navigation remain server-rendered; the optional Analytics component is isolated and loads only with a valid GA4 ID.
-- A persistent sitemap/robots/metadata origin can be changed through `NEXT_PUBLIC_SITE_URL` after the production domain is chosen.
+- The production origin defaults to `https://hyderabadmeet.vercel.app` and can be overridden with `NEXT_PUBLIC_SITE_URL`; canonicals, robots, sitemap, Open Graph and structured data all use this value.
 
 ## Structured data intentionally not added
 
@@ -22,7 +22,7 @@
 
 - No `.env.local` or measurement credentials were present. Copy `.env.example` to `.env.local`, set `NEXT_PUBLIC_GA_ID` for GA4, and set `GOOGLE_SITE_VERIFICATION` for Search Console HTML-tag verification.
 - After deployment, verify the production domain in Search Console, submit `/sitemap.xml`, inspect representative profile/location URLs, then review indexing, rich-result, and Core Web Vitals reports.
-- The canonical origin still defaults to `https://www.aarohiverma.in`, the reference site host. Change `NEXT_PUBLIC_SITE_URL` before launch if Hyderabad Meet will use a new domain.
+- Set `NEXT_PUBLIC_SITE_URL=https://hyderabadmeet.vercel.app` in Vercel Production environment variables, then redeploy so generated metadata and crawl files use the production origin.
 
 ## Validation
 

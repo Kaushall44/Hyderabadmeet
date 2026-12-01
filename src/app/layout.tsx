@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   creator: 'Hyderabad Meet',
   publisher: 'Hyderabad Meet',
   category: 'local services',
-  openGraph: { type: 'website', siteName: 'Hyderabad Meet', locale: 'en_IN', title: 'Hyderabad Meet | Profiles & City Guides', description: 'Browse featured profiles and neighborhood guides across Hyderabad.' },
+  openGraph: { type: 'website', siteName: 'Hyderabad Meet', locale: 'en_IN', url: siteUrl, title: 'Hyderabad Meet | Profiles & City Guides', description: 'Browse featured profiles and neighborhood guides across Hyderabad.' },
   twitter: { card: 'summary_large_image', title: 'Hyderabad Meet | Profiles & City Guides', description: 'Browse featured profiles and neighborhood guides across Hyderabad.' },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
   ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } } : {}),
@@ -31,7 +31,7 @@ export const viewport: Viewport = { themeColor: '#3a131e', colorScheme: 'dark' }
 
 export default function RootLayout({children}:{children:ReactNode}) {
   const schema = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'Hyderabad Meet', url: siteUrl, logo: `${siteUrl}/icon.svg`, email: 'info.aarohiverma@gmail.com', telephone: '+91-85957-67689', areaServed: { '@type': 'City', name: 'Hyderabad' } },
+    { '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'Hyderabad Meet', url: siteUrl, logo: `${siteUrl}/icon.svg`, telephone: '+91-69696-96969', areaServed: { '@type': 'City', name: 'Hyderabad' } },
     { '@type': 'WebSite', '@id': `${siteUrl}/#website`, name: 'Hyderabad Meet', url: siteUrl, inLanguage: 'en-IN', publisher: { '@id': `${siteUrl}/#organization` } },
   ] };
   return <html lang="en-IN"><body><ScrollProgress/><Header/><main>{children}</main><Footer/><FloatingContact/><AgeGate/><GoogleAnalytics/><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(schema).replace(/</g,'\\u003c')}}/></body></html>;
