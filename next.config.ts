@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next';
+import { profiles } from './src/data/site';
 
 const nextConfig: NextConfig = {
   compress: true,
@@ -27,7 +28,7 @@ const nextConfig: NextConfig = {
       { source: '/terms', destination: '/legal/terms', permanent: true },
       { source: '/privacy', destination: '/legal/privacy', permanent: true },
       { source: '/disclaimer', destination: '/legal/disclaimer', permanent: true },
-      { source: '/:slug.html', destination: '/profiles/:slug', permanent: true },
+      ...profiles.map(({ slug }) => ({ source: `/${slug}.html`, destination: `/profiles/${slug}`, permanent: true })),
     ];
   },
 };
