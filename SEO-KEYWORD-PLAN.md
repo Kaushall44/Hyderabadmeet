@@ -22,3 +22,21 @@ This is a qualitative keyword map based on the site’s existing profile directo
 - Contact page: phone, WhatsApp, and email enquiry intent.
 
 Avoid unsupported qualifiers such as “verified,” “available now,” or “best.” Do not add keyword variants to every title or image description. Keep one canonical URL for each page and use descriptive internal links that explain the destination.
+
+## 2026-12-03 on-page targets
+
+These are the primary phrases used to align each indexable route's title, H1, and opening copy. Volume, difficulty, and ranking positions remain unverified until Search Console data is available.
+
+| Page | Primary phrase | Secondary terms |
+| --- | --- | --- |
+| `/` | Hyderabad Meet | Hyderabad escort profiles; companion profiles; Hyderabad neighborhood guides |
+| `/profiles` | Hyderabad escort profiles | companion introductions; profile availability; Hyderabad profiles |
+| `/profiles/[slug]` | `{profile name} escort profile in Hyderabad` | listed neighborhood; profile details; enquiry |
+| `/locations` | Hyderabad escort profiles by area | Hyderabad neighborhood guides; local profile areas |
+| `/locations/[slug]` | Hyderabad escort profiles in `{area}` | `{area}` profile guide; nearby areas |
+| `/services` | Hyderabad escort and companion services | dining; social outings; city visits; events |
+| `/pricing` | Hyderabad escort profile pricing | indicative pricing; enquiry terms; availability |
+| `/contact` | Hyderabad profile enquiries | Hyderabad Meet contact; WhatsApp enquiry |
+| `/about` | Hyderabad profile directory | Hyderabad Meet; escort and companion introductions |
+
+The brand remains **Hyderabad Meet**. No keyword-volume claims are made. Avoid treating “AEO” or “GEO” markup as a substitute for useful, visible answers and consistent first-party information.
